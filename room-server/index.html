@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../_assets/xjarid.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="zensical-0.0.32">
     
     
       
@@ -31,10 +31,15 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.53a7feaf.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.dfe2e883.min.css">
       
       
 
@@ -48,14 +53,14 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
       <link rel="stylesheet" href="../_stylesheets/extra.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -76,7 +81,7 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
     <div data-md-component="skip">
       
         
@@ -96,14 +101,14 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="MeshCore EastMesh Docs" class="md-header__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
+    <a href="./.." title="MeshCore EastMesh Docs" class="md-header__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
       
-  <img src="../_assets/xjarid.svg" alt="logo">
+  <img src="../_assets/xjarid.svg" alt="MeshCore EastMesh Docs">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer">
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -155,59 +160,30 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search">
+        <label class="md-header__button md-icon" for="__search" aria-label="Search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
         </label>
-        <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
-      </label>
-      <nav class="md-search__options" aria-label="Search">
-        
-        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-        </button>
-      </nav>
-      
-        <div class="md-search__suggest" data-md-component="search-suggest"></div>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            Initializing search
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
 </div>
       
     
-    
-      <div class="md-header__source">
+    <div class="md-header__source">
+      
         <a href="https://github.com/xJARiD/MeshCore-EastMesh" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     xJARiD/MeshCore-EastMesh
   </div>
 </a>
-      </div>
-    
+      
+    </div>
   </nav>
   
 </header>
@@ -233,9 +209,9 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="MeshCore EastMesh Docs" class="md-nav__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
+    <a href="./.." title="MeshCore EastMesh Docs" class="md-nav__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
       
-  <img src="../_assets/xjarid.svg" alt="logo">
+  <img src="../_assets/xjarid.svg" alt="MeshCore EastMesh Docs">
 
     </a>
     MeshCore EastMesh Docs
@@ -245,7 +221,7 @@
       <a href="https://github.com/xJARiD/MeshCore-EastMesh" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     xJARiD/MeshCore-EastMesh
@@ -262,7 +238,7 @@
   
   
     <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+      <a href="./.." class="md-nav__link">
         
   
   
@@ -400,7 +376,7 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
       
       
         
@@ -424,7 +400,7 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="./" class="md-nav__link md-nav__link--active">
+      <a href="././" class="md-nav__link md-nav__link--active">
         
   
   
@@ -443,7 +419,8 @@
       
         
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -452,7 +429,7 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
@@ -770,10 +747,24 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
                   <div class="md-sidebar__inner">
                     
 
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
   
   
   
@@ -782,7 +773,7 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      Table of contents
+      On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
@@ -961,40 +952,38 @@
               <article class="md-content__inner md-typeset">
                 
                   
-
-
   
     <a href="https://github.com/xJARiD/MeshCore-EastMesh/edit/main/eastmesh-docs/room-server.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
     </a>
   
   
 
 
-<h1 id="room-server">Room Server</h1>
+<h1 id="room-server">Room Server<a class="headerlink" href="#room-server" title="Permanent link">&para;</a></h1>
 <p>The <code>room-server-eastmesh-bridge-mqtt</code> track (<code>*_room_server_mqtt_bridge</code> builds) is a normal MeshCore room server with four EastMesh additions:</p>
 <ul>
 <li><strong>Wi-Fi and a web panel</strong> for setup in a browser</li>
 <li><strong>Room sync:</strong> posts are shared with every other room server on the same broker and room name, so one room can span several areas</li>
-<li><strong>An MQTT bridge</strong> that can relay mesh packets like the <a href="../observer-mqtt-bridge/">Observer MQTT Bridge</a></li>
+<li><strong>An MQTT bridge</strong> that can relay mesh packets like the <a href=".././observer-mqtt-bridge/">Observer MQTT Bridge</a></li>
 <li><strong>Repeating</strong>, with a choice of repeating everything, only bridged packets, or nothing</li>
 </ul>
 <p>There is a room server build for every board with a <code>*_repeater_observer_mqtt_bridge</code> build, for example <code>heltec_v4_room_server_mqtt_bridge</code>.</p>
-<p>Every command is listed in the <a href="../custom-cli/#room-server-mqtt-bridge-commands">CLI Reference</a>.</p>
-<h2 id="setup">Setup</h2>
-<p>You need an MQTT broker that every room server can reach. Any broker works. <a href="../observer-mqtt-bridge/#1-run-a-broker">Run a broker</a> shows a Mosquitto example.</p>
+<p>Every command is listed in the <a href=".././custom-cli/#room-server-mqtt-bridge-commands">CLI Reference</a>.</p>
+<h2 id="setup">Setup<a class="headerlink" href="#setup" title="Permanent link">&para;</a></h2>
+<p>You need an MQTT broker that every room server can reach. Any broker works. <a href=".././observer-mqtt-bridge/#1-run-a-broker">Run a broker</a> shows a Mosquitto example.</p>
 <ol>
-<li><a href="../releases/">Flash</a> the room server.</li>
+<li><a href=".././releases/">Flash</a> the room server.</li>
 <li>
 <p>Join Wi-Fi, either:</p>
 <ul>
 <li>from a phone or laptop: join the <code>EastMesh-Room-XXXX</code> <a href="#setup-ap">setup AP</a>, open <code>https://192.168.4.1/</code>, log in with the admin password, and save the SSID and password in the <strong>Wi-Fi</strong> section, or</li>
 <li>
 <p>from the serial console:</p>
-<p><code>text
-set wifi.ssid &lt;your-ssid&gt;
-set wifi.pwd &lt;your-password&gt;</code></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>set wifi.ssid &lt;your-ssid&gt;
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>set wifi.pwd &lt;your-password&gt;
+</span></code></pre></div>
 </li>
 </ul>
 </li>
@@ -1004,13 +993,13 @@ set wifi.pwd &lt;your-password&gt;</code></p>
 <li>Pick the radio preset and the AU region, then reboot.</li>
 <li>
 <p>Set the broker, secret and room name, in the panel or the CLI:</p>
-<p><code>text
-set bridge.peer.host mqtt.example.com
-set bridge.peer.port 1883
-set bridge.peer.username &lt;user&gt;
-set bridge.peer.password &lt;password&gt;
-set bridge.secret &lt;shared-secret&gt;
-set bridge.topic EastMesh</code></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>set bridge.peer.host mqtt.example.com
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>set bridge.peer.port 1883
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>set bridge.peer.username &lt;user&gt;
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>set bridge.peer.password &lt;password&gt;
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>set bridge.secret &lt;shared-secret&gt;
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>set bridge.topic EastMesh
+</span></code></pre></div>
 </li>
 <li>
 <p>Check that <code>get bridge.status</code> and <code>get bridge.sync</code> both report <code>online</code>.</p>
@@ -1018,7 +1007,7 @@ set bridge.topic EastMesh</code></p>
 </ol>
 <p>To set up several room servers the same way, configure one, then use <a href="#import-export">Import / Export</a> in the web panel to copy its access, bridge and room sync settings to the others.</p>
 <p>Every room server that should share posts needs the <strong>same broker, <code>bridge.secret</code> and room name</strong> (<code>bridge.topic</code>).</p>
-<h2 id="room-sync">Room Sync</h2>
+<h2 id="room-sync">Room Sync<a class="headerlink" href="#room-sync" title="Permanent link">&para;</a></h2>
 <p>The room name (<code>bridge.topic</code>) decides which room servers share posts. Use 1 to 32 characters from <code>A-Z a-z 0-9 - _</code>. <code>set bridge.topic off</code> turns sync off.</p>
 <p><strong>Room sync shares everything posted to the room.</strong> Anyone running a room server with the same broker, room name and secret can read and post to it, so choose who you share those with.</p>
 <ul>
@@ -1031,7 +1020,7 @@ set bridge.topic EastMesh</code></p>
 <li>Clients see a synced post under the original author's public key. The app shows the author's name only if it already knows that contact.</li>
 </ul>
 <p>To test sync without a client app, run <code>room.post hello</code> from the serial console or the web panel CLI, then check <code>get bridge.sync</code> on another room server.</p>
-<h2 id="repeating">Repeating</h2>
+<h2 id="repeating">Repeating<a class="headerlink" href="#repeating" title="Permanent link">&para;</a></h2>
 <p>Repeating controls whether the room server passes on <strong>other nodes'</strong> packets. Whatever you choose, the room always handles its own logins and posts over LoRa and the bridge, and room sync keeps working.</p>
 <p>The web panel's <strong>Repeating</strong> control sets two commands:</p>
 <table>
@@ -1068,22 +1057,22 @@ set bridge.topic EastMesh</code></p>
 </tr>
 </tbody>
 </table>
-<p>This assumes the default <code>bridge.source logTx</code>, where the room sends the broker what it transmits on LoRa. See <a href="../observer-mqtt-bridge/#what-gets-bridged">What gets bridged</a>.</p>
+<p>This assumes the default <code>bridge.source logTx</code>, where the room sends the broker what it transmits on LoRa. See <a href=".././observer-mqtt-bridge/#what-gets-bridged">What gets bridged</a>.</p>
 <p>Upstream MeshCore room servers don't repeat. This firmware turns repeating on by default so bridged packets reach LoRa. A board that already has saved settings from an upstream room server keeps <code>repeat off</code> until you change it.</p>
-<h3 id="mqtt-connected-room-only">MQTT-Connected Room Only</h3>
+<h3 id="mqtt-connected-room-only">MQTT-Connected Room Only<a class="headerlink" href="#mqtt-connected-room-only" title="Permanent link">&para;</a></h3>
 <p>To run a room that syncs posts and accepts logins over MQTT, without bridging the rest of your mesh, choose <strong>Room traffic only</strong> in the web panel, or:</p>
-<pre><code class="language-text">set repeat off
-set bridge.gateway off
-</code></pre>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>set repeat off
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>set bridge.gateway off
+</span></code></pre></div>
 <ul>
 <li>Local LoRa traffic, such as companion adverts, stays local.</li>
 <li>Traffic from other meshes on the broker is not put on your LoRa.</li>
 <li>Users can still log in and post on LoRa or over the bridge.</li>
 <li>Posts still sync with every room server on the same broker, room name and <code>bridge.secret</code>.</li>
 </ul>
-<h3 id="lora-only">LoRa Only</h3>
+<h3 id="lora-only">LoRa Only<a class="headerlink" href="#lora-only" title="Permanent link">&para;</a></h3>
 <p>To run the room on LoRa with no MQTT at all, use <code>set bridge.enabled off</code>. This also stops room sync, because sync uses the bridge's MQTT connection.</p>
-<h2 id="logins-and-access">Logins And Access</h2>
+<h2 id="logins-and-access">Logins And Access<a class="headerlink" href="#logins-and-access" title="Permanent link">&para;</a></h2>
 <p>A room server has two passwords:</p>
 <ul>
 <li><strong>Room password</strong> (<code>set guest.password &lt;password&gt;</code>): what users log in with to read and post. Our builds default it to <code>hello</code>, so change it unless the room is meant to be open.</li>
@@ -1117,13 +1106,13 @@ set bridge.gateway off
 </tbody>
 </table>
 <p>Read-only guests receive the room's posts, but anything they post is dropped and they only get basic telemetry. Turning read-only on makes the room readable by anyone who can reach it.</p>
-<h3 id="removing-existing-users">Removing Existing Users</h3>
+<h3 id="removing-existing-users">Removing Existing Users<a class="headerlink" href="#removing-existing-users" title="Permanent link">&para;</a></h3>
 <p>Someone who has logged in since the last restart can log in again with a blank password and keeps their previous access, even after you change the room password or turn read-only logins off. To remove them:</p>
 <ul>
 <li><strong>Restart the room server.</strong> Only admins are saved across restarts, so everyone else has to log in again with the current password.</li>
 <li>Or remove one user with <code>setperm &lt;public-key&gt; 0</code>.</li>
 </ul>
-<h2 id="setup-ap">Setup AP</h2>
+<h2 id="setup-ap">Setup AP<a class="headerlink" href="#setup-ap" title="Permanent link">&para;</a></h2>
 <p>While Wi-Fi isn't configured, or has been down for a minute, the room server opens an open Wi-Fi network named <code>EastMesh-Room-XXXX</code>, where <code>XXXX</code> is the first four hex digits of its public key. Join it and open <code>https://192.168.4.1/</code> to reach the <a href="#web-panel">web panel</a>. <code>http://192.168.4.1/</code> redirects there. Boards with a display show <code>AP: 192.168.4.1</code> in place of the IP address while it's open.</p>
 <ul>
 <li>The panel still needs the admin password, so change it from the default during setup.</li>
@@ -1132,7 +1121,7 @@ set bridge.gateway off
 <li>The setup AP only opens while the web panel is on (<code>set web on</code>, the default).</li>
 <li><code>set wifi.ap off</code> stops it ever opening; <code>set wifi.ap on</code> allows it again. <code>get wifi.ap</code> shows its state.</li>
 </ul>
-<h2 id="web-panel">Web Panel</h2>
+<h2 id="web-panel">Web Panel<a class="headerlink" href="#web-panel" title="Permanent link">&para;</a></h2>
 <p>Open <code>https://&lt;room-ip&gt;/</code>, accept the certificate warning, and log in with the room server admin password. The IP address is on the home screen of boards with a display (<code>IP: -</code> until Wi-Fi connects), or in <code>get wifi.status</code>. Before Wi-Fi is set up, use the <a href="#setup-ap">setup AP</a> at <code>https://192.168.4.1/</code>.</p>
 <p>The browser tab and the page heading show the room's name, so several room servers are easy to tell apart.</p>
 <p>The panel stays hidden until your session is confirmed. With no session, or after the room server restarts, it goes straight to login.</p>
@@ -1151,7 +1140,7 @@ set bridge.gateway off
 </ul>
 <p>Password fields are write-only and clear after saving. Every control runs a CLI command.</p>
 <p>The room server panel has no <code>/stats</code> page, firmware update banner, or MQTT observer settings.</p>
-<h3 id="import-export">Import / Export</h3>
+<h3 id="import-export">Import / Export<a class="headerlink" href="#import-export" title="Permanent link">&para;</a></h3>
 <p><code>Export settings</code> reads these settings from the room server and downloads them as a JSON file. <code>Import settings</code> applies a file to the room server you're logged in to:</p>
 <ul>
 <li><strong>Access:</strong> room password, allow read-only logins</li>
@@ -1160,18 +1149,18 @@ set bridge.gateway off
 </ul>
 <p>The room server can't read back the MQTT password, so the export leaves <code>"password": ""</code> blank unless you type it into the MQTT <strong>Password</strong> field before pressing <code>Export settings</code>. Fill it in by hand in the file if you need it. On import, a blank password is skipped and the room server keeps its current one. Passwords are stored in the file as plain text, so keep it private.</p>
 <p>On import, the panel lists the settings it found and asks before applying them. Settings missing from the file are left unchanged, so you can write a file by hand with only the settings you want to set. The bridge is switched on or off last. The bridge secret, Wi-Fi, admin password and radio settings aren't included; set them separately.</p>
-<pre><code class="language-json">{
-  &quot;kind&quot;: &quot;eastmesh-room-server-config&quot;,
-  &quot;version&quot;: 1,
-  &quot;access&quot;: { &quot;room_password&quot;: &quot;hello&quot;, &quot;allow_read_only&quot;: &quot;off&quot; },
-  &quot;mqtt_bridge&quot;: { &quot;bridge&quot;: &quot;on&quot;, &quot;server&quot;: &quot;mqtt.example.com:1883&quot;, &quot;username&quot;: &quot;room&quot;, &quot;password&quot;: &quot;secret&quot; },
-  &quot;room_sync&quot;: { &quot;room_name&quot;: &quot;EastMesh&quot;, &quot;repeating&quot;: &quot;all&quot; }
-}
-</code></pre>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">&quot;kind&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;eastmesh-room-server-config&quot;</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span><span class="nt">&quot;version&quot;</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span><span class="nt">&quot;access&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;room_password&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;hello&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;allow_read_only&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;off&quot;</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span><span class="nt">&quot;mqtt_bridge&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;bridge&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;on&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;server&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;mqtt.example.com:1883&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;username&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;room&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;password&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;secret&quot;</span><span class="w"> </span><span class="p">},</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span><span class="nt">&quot;room_sync&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">&quot;room_name&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;EastMesh&quot;</span><span class="p">,</span><span class="w"> </span><span class="nt">&quot;repeating&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;all&quot;</span><span class="w"> </span><span class="p">}</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="p">}</span>
+</span></code></pre></div>
 <p><code>repeating</code> is <code>all</code> (repeat all packets), <code>bridged</code> (repeat bridged packets only) or <code>off</code> (room traffic only). See <a href="#repeating">Repeating</a>.</p>
-<h2 id="web-api">Web API</h2>
-<p>Room servers serve the same <a href="../api/#room-server-builds">Web API</a> as observers, logged in with the room server admin password. Stats history isn't available. Useful commands through <code>/api/command</code> include <code>get bridge.status</code>, <code>get bridge.sync</code>, <code>get mqtt.client_env</code> and <code>room.post &lt;text&gt;</code>.</p>
-<h2 id="troubleshooting">Troubleshooting</h2>
+<h2 id="web-api">Web API<a class="headerlink" href="#web-api" title="Permanent link">&para;</a></h2>
+<p>Room servers serve the same <a href=".././api/#room-server-builds">Web API</a> as observers, logged in with the room server admin password. Stats history isn't available. Useful commands through <code>/api/command</code> include <code>get bridge.status</code>, <code>get bridge.sync</code>, <code>get mqtt.client_env</code> and <code>room.post &lt;text&gt;</code>.</p>
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
 <p><code>get bridge.status</code> shows the bridge state, the broker, and whether repeat is on:</p>
 <table>
 <thead>
@@ -1216,13 +1205,15 @@ set bridge.gateway off
 <li><strong><code>bad</code> keeps rising:</strong> another room server on the same room name has a different <code>bridge.secret</code>, or a room server's clock is wrong so its posts look more than 24 hours old. Check the clock with <code>clock</code> on each, and NTP with <code>get ntp.server1</code>.</li>
 <li><strong>Bridged packets don't reach LoRa after migrating from upstream:</strong> the board kept <code>repeat off</code>. See <a href="#repeating">Repeating</a>.</li>
 </ul>
-<h2 id="related-docs">Related Docs</h2>
+<h2 id="related-docs">Related Docs<a class="headerlink" href="#related-docs" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="../observer-mqtt-bridge/">Observer MQTT Bridge</a></li>
-<li><a href="../api/">Repeater Web API</a></li>
-<li><a href="../releases/">Download and Flash Releases</a></li>
-<li><a href="../custom-cli/#room-server-mqtt-bridge-commands">CLI Reference</a></li>
+<li><a href=".././observer-mqtt-bridge/">Observer MQTT Bridge</a></li>
+<li><a href=".././api/">Repeater Web API</a></li>
+<li><a href=".././releases/">Download and Flash Releases</a></li>
+<li><a href=".././custom-cli/#room-server-mqtt-bridge-commands">CLI Reference</a></li>
 </ul>
+
+
 
 
 
@@ -1253,8 +1244,8 @@ set bridge.gateway off
   
   
     Made with
-    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
-      Material for MkDocs
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
     </a>
   
 </div>
@@ -1272,10 +1263,10 @@ set bridge.gateway off
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.action.edit", "content.code.copy", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["content.action.edit","content.code.copy","search.highlight","search.suggest"],"search":"../assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.91a19a9e.min.js"></script>
       
     
   </body>
