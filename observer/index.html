@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../_assets/xjarid.svg">
-      <meta name="generator" content="zensical-0.0.32">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -31,15 +31,10 @@
       
     
     
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-      
-      <link rel="stylesheet" href="../assets/stylesheets/modern/main.53a7feaf.min.css">
-      
-        
-          
-        
-        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.dfe2e883.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -53,14 +48,14 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
     
       <link rel="stylesheet" href="../_stylesheets/extra.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -81,7 +76,7 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
         
@@ -101,14 +96,14 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="./.." title="MeshCore EastMesh Docs" class="md-header__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
+    <a href=".." title="MeshCore EastMesh Docs" class="md-header__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
       
-  <img src="../_assets/xjarid.svg" alt="MeshCore EastMesh Docs">
+  <img src="../_assets/xjarid.svg" alt="logo">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -160,30 +155,59 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
         </label>
-        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
-  <button type="button" class="md-search__button">
-    Search
-  </button>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
       
     
-    <div class="md-header__source">
-      
+    
+      <div class="md-header__source">
         <a href="https://github.com/xJARiD/MeshCore-EastMesh" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     xJARiD/MeshCore-EastMesh
   </div>
 </a>
-      
-    </div>
+      </div>
+    
   </nav>
   
 </header>
@@ -209,9 +233,9 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="./.." title="MeshCore EastMesh Docs" class="md-nav__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
+    <a href=".." title="MeshCore EastMesh Docs" class="md-nav__button md-logo" aria-label="MeshCore EastMesh Docs" data-md-component="logo">
       
-  <img src="../_assets/xjarid.svg" alt="MeshCore EastMesh Docs">
+  <img src="../_assets/xjarid.svg" alt="logo">
 
     </a>
     MeshCore EastMesh Docs
@@ -221,7 +245,7 @@
       <a href="https://github.com/xJARiD/MeshCore-EastMesh" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     xJARiD/MeshCore-EastMesh
@@ -238,7 +262,7 @@
   
   
     <li class="md-nav__item">
-      <a href="./.." class="md-nav__link">
+      <a href=".." class="md-nav__link">
         
   
   
@@ -322,7 +346,7 @@
   
     <li class="md-nav__item md-nav__item--active">
       
-      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
         
@@ -346,7 +370,7 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="././" class="md-nav__link md-nav__link--active">
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -365,8 +389,7 @@
       
         
 
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
   
@@ -375,7 +398,7 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      On this page
+      Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
@@ -449,7 +472,7 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Check It&#x27;s Working">
+    <nav class="md-nav" aria-label="Check It&#39;s Working">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -741,24 +764,10 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
-                  
-                    
-                    
-                    
-                      
-                    
-                    
-                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-                      <div class="md-sidebar-button__wrapper">
-                        <label class="md-sidebar-button" for="__toc"></label>
-                      </div>
-                    
-                  
                   <div class="md-sidebar__inner">
                     
 
-
-<nav class="md-nav md-nav--secondary" aria-label="On this page">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
   
@@ -767,7 +776,7 @@
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
-      On this page
+      Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
@@ -841,7 +850,7 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Check It&#x27;s Working">
+    <nav class="md-nav" aria-label="Check It&#39;s Working">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -940,16 +949,18 @@
               <article class="md-content__inner md-typeset">
                 
                   
+
+
   
     <a href="https://github.com/xJARiD/MeshCore-EastMesh/edit/main/eastmesh-docs/observer.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
       
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-file-pen" viewBox="0 0 24 24"><path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34"/><path d="M14 2v5a1 1 0 0 0 1 1h5M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
     </a>
   
   
 
 
-<h1 id="observer">Observer<a class="headerlink" href="#observer" title="Permanent link">&para;</a></h1>
+<h1 id="observer">Observer</h1>
 <p>An observer is a normal MeshCore repeater that also connects to Wi-Fi and publishes what it hears to MQTT brokers such as EastMesh Core. That data feeds <a href="https://core.eastmesh.au">CoreScope</a>, the EastMesh network map and telemetry view.</p>
 <p><strong>Observer builds are intended for Eastern Australia repeaters only.</strong> Running one elsewhere can skew shared network data.</p>
 <table>
@@ -974,26 +985,26 @@
 <tr>
 <td><code>observer-eastmesh-bridge-mqtt</code></td>
 <td><code>*_repeater_observer_mqtt_bridge</code></td>
-<td>everything above, plus an <a href=".././observer-mqtt-bridge/">MQTT mesh bridge</a> through a broker you run</td>
+<td>everything above, plus an <a href="../observer-mqtt-bridge/">MQTT mesh bridge</a> through a broker you run</td>
 </tr>
 </tbody>
 </table>
-<p>Everything on this page applies to all three. Every command is listed in the <a href=".././custom-cli/#observer-commands">CLI Reference</a>.</p>
-<h2 id="setup">Setup<a class="headerlink" href="#setup" title="Permanent link">&para;</a></h2>
-<p>After <a href=".././releases/">flashing</a>, connect to the serial console or the <a href=".././web-panel/">web panel</a> and run:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>set wifi.ssid &lt;your-ssid&gt;
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>set wifi.pwd &lt;your-password&gt;
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>get wifi.status
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>set mqtt.iata &lt;code&gt;
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>get mqtt.status
-</span></code></pre></div>
+<p>Everything on this page applies to all three. Every command is listed in the <a href="../custom-cli/#observer-commands">CLI Reference</a>.</p>
+<h2 id="setup">Setup</h2>
+<p>After <a href="../releases/">flashing</a>, connect to the serial console or the <a href="../web-panel/">web panel</a> and run:</p>
+<pre><code class="language-text">set wifi.ssid &lt;your-ssid&gt;
+set wifi.pwd &lt;your-password&gt;
+get wifi.status
+set mqtt.iata &lt;code&gt;
+get mqtt.status
+</code></pre>
 <p>Then, optionally:</p>
 <ul>
 <li><code>set mqtt.owner &lt;your-companion-public-key&gt;</code> and <code>set mqtt.email &lt;email&gt;</code>, so the broker can associate the observer with you</li>
 <li>enable a second broker, for example <code>set mqtt.meshmapper on</code></li>
 </ul>
 <p>On boards with the web panel, <code>set web on</code> gives you a browser UI for the same settings. When setup is done, <code>set web off</code> leaves the most memory for MQTT. See <a href="#web-panel-and-memory">Web panel and memory</a>.</p>
-<h2 id="choose-your-iata-code">Choose Your IATA Code<a class="headerlink" href="#choose-your-iata-code" title="Permanent link">&para;</a></h2>
+<h2 id="choose-your-iata-code">Choose Your IATA Code</h2>
 <p>The IATA code is the three-letter airport code for your area, for example <code>BNE</code> or <code>MEL</code>. It goes into every MQTT topic the observer publishes (<code>meshcore/&lt;IATA&gt;/&lt;device&gt;/...</code>), and CoreScope uses it to group observers by area. Pick the nearest airport.</p>
 <ul>
 <li>New installs start as <code>UNSET</code>. <strong>While the code is <code>UNSET</code>, no broker connects</strong>, so this is the one setting you can't skip.</li>
@@ -1001,7 +1012,7 @@
 <li>Changing the code publishes a retained <code>offline</code> status on the old topic, then reconnects under the new one.</li>
 <li><code>set mqtt.iata UNSET</code> takes the observer off MQTT until a real code is saved.</li>
 </ul>
-<h2 id="mqtt-brokers">MQTT Brokers<a class="headerlink" href="#mqtt-brokers" title="Permanent link">&para;</a></h2>
+<h2 id="mqtt-brokers">MQTT Brokers</h2>
 <p>An observer can publish to <strong>at most two brokers at once</strong>.</p>
 <table>
 <thead>
@@ -1045,19 +1056,19 @@
 </tbody>
 </table>
 <p>The curated brokers use JWT tokens signed with the observer's own identity, with the broker host as the token audience, so they need no passwords.</p>
-<h3 id="custom-broker">Custom Broker<a class="headerlink" href="#custom-broker" title="Permanent link">&para;</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>set mqtt.custom.host mqtt.example.com
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>set mqtt.custom.port 1883
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>set mqtt.custom.username &lt;user&gt;
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>set mqtt.custom.password &lt;password&gt;
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>set mqtt.custom on
-</span></code></pre></div>
+<h3 id="custom-broker">Custom Broker</h3>
+<pre><code class="language-text">set mqtt.custom.host mqtt.example.com
+set mqtt.custom.port 1883
+set mqtt.custom.username &lt;user&gt;
+set mqtt.custom.password &lt;password&gt;
+set mqtt.custom on
+</code></pre>
 <ul>
 <li>The default transport is plain TCP. <code>set mqtt.custom.transport wss</code> switches to MQTT over secure WebSockets on the fixed <code>/mqtt</code> path, verified against the ESP-IDF root CA bundle.</li>
 <li>Custom brokers use username and password, not JWT.</li>
 <li>Topics are the same <code>meshcore/&lt;IATA&gt;/&lt;device&gt;/&lt;leaf&gt;</code> layout as the curated brokers.</li>
 </ul>
-<h3 id="what-gets-published">What Gets Published<a class="headerlink" href="#what-gets-published" title="Permanent link">&para;</a></h3>
+<h3 id="what-gets-published">What Gets Published</h3>
 <table>
 <thead>
 <tr>
@@ -1090,7 +1101,7 @@
 </tbody>
 </table>
 <p>Turning a connected broker off publishes a retained <code>"status":"offline"</code> message before disconnecting, so CoreScope shows the observer as offline rather than stale.</p>
-<h2 id="check-its-working">Check It's Working<a class="headerlink" href="#check-its-working" title="Permanent link">&para;</a></h2>
+<h2 id="check-its-working">Check It's Working</h2>
 <p><code>get mqtt.status</code> shows Wi-Fi, NTP, the IATA code, and both broker slots:</p>
 <ul>
 <li><code>p:&lt;broker&gt;:&lt;state&gt;</code> is the primary slot and <code>s:&lt;broker&gt;:&lt;state&gt;</code> the secondary, or <code>-</code> when empty. A custom broker appears as <code>custom:&lt;transport&gt;:&lt;state&gt;</code>, for example <code>p:custom:wss:up</code>.</li>
@@ -1102,21 +1113,21 @@
 <li><code>gw:ok</code> or <code>gw:lost</code>: whether the gateway is answering</li>
 <li><code>wd:&lt;n&gt;</code>: how many times the connectivity watchdog has forced a reconnect since boot</li>
 </ul>
-<h3 id="connectivity-watchdog">Connectivity Watchdog<a class="headerlink" href="#connectivity-watchdog" title="Permanent link">&para;</a></h3>
+<h3 id="connectivity-watchdog">Connectivity Watchdog</h3>
 <p>Some access points keep advertising Wi-Fi after losing their internet uplink, so the observer looks connected but nothing gets through. While Wi-Fi reports connected, the observer probes its gateway every 30 seconds. If the gateway stays silent for 3 minutes, the observer forces a full reconnect, backing off up to 48 minutes between attempts while the outage lasts.</p>
 <p>To force a reconnect yourself, run <code>wifi reconnect</code>. It drops the association and rejoins after a full channel scan.</p>
-<h3 id="time">Time<a class="headerlink" href="#time" title="Permanent link">&para;</a></h3>
+<h3 id="time">Time</h3>
 <p>MQTT authentication needs the correct time, so observers sync over NTP. The defaults are <code>au.pool.ntp.org</code>, <code>time.google.com</code> and <code>time.cloudflare.com</code>. Change them with <code>set ntp.server1|2|3 &lt;host&gt;</code> if your network blocks those.</p>
-<h2 id="web-panel-and-memory">Web Panel And Memory<a class="headerlink" href="#web-panel-and-memory" title="Permanent link">&para;</a></h2>
-<p>On supported ESP32 boards the observer can serve a local HTTPS panel for setup, settings and stats. See <a href=".././web-panel/">Repeater Web Panel</a>.</p>
+<h2 id="web-panel-and-memory">Web Panel And Memory</h2>
+<p>On supported ESP32 boards the observer can serve a local HTTPS panel for setup, settings and stats. See <a href="../web-panel/">Repeater Web Panel</a>.</p>
 <p>The panel's TLS sessions use the same internal memory as the MQTT connections, so:</p>
 <ul>
 <li>use <code>set web on</code> for setup and troubleshooting</li>
 <li>use <code>set web off</code> afterwards on observers that need maximum headroom, especially with two WSS brokers</li>
 </ul>
-<p><code>get web.status</code> reports <code>heals:&lt;n&gt;</code> (panel restarts because memory was too fragmented for a TLS handshake) and <code>deferred:&lt;n&gt;</code> (start attempts postponed until memory recovered). For a scripted check, <code>eastmesh-tools/web-heap-check.sh</code> is described in the <a href=".././custom-cli/#heap-health-check-script">CLI Reference</a>.</p>
-<h2 id="observer-esp-now-builds">Observer ESP-NOW Builds<a class="headerlink" href="#observer-esp-now-builds" title="Permanent link">&para;</a></h2>
-<p><code>*_repeater_observer_espnow</code> builds add a local ESP-NOW bridge between nearby repeaters, for example to link a repeater on <code>Australia (Narrow)</code> with one on <code>Australia (Mid)</code>. ESP-NOW is a short-range Wi-Fi radio link, not an internet bridge. To bridge distant meshes over the internet, use the <a href=".././observer-mqtt-bridge/">Observer MQTT Bridge</a>.</p>
+<p><code>get web.status</code> reports <code>heals:&lt;n&gt;</code> (panel restarts because memory was too fragmented for a TLS handshake) and <code>deferred:&lt;n&gt;</code> (start attempts postponed until memory recovered). For a scripted check, <code>eastmesh-tools/web-heap-check.sh</code> is described in the <a href="../custom-cli/#heap-health-check-script">CLI Reference</a>.</p>
+<h2 id="observer-esp-now-builds">Observer ESP-NOW Builds</h2>
+<p><code>*_repeater_observer_espnow</code> builds add a local ESP-NOW bridge between nearby repeaters, for example to link a repeater on <code>Australia (Narrow)</code> with one on <code>Australia (Mid)</code>. ESP-NOW is a short-range Wi-Fi radio link, not an internet bridge. To bridge distant meshes over the internet, use the <a href="../observer-mqtt-bridge/">Observer MQTT Bridge</a>.</p>
 <p>Because ESP-NOW shares the Wi-Fi radio, <strong>the bridge channel must match the Wi-Fi channel</strong>:</p>
 <ol>
 <li>Run <code>get wifi.status</code> and note <code>channel:&lt;n&gt;</code>.</li>
@@ -1124,20 +1135,20 @@
 <li>If they differ, run <code>set bridge.channel &lt;n&gt;</code>.</li>
 <li>Use the same <code>bridge.channel</code> and <code>bridge.secret</code> on every ESP-NOW node that should talk together.</li>
 </ol>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>&gt; get wifi.status
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>&gt; ssid:EastMesh-IoT status:connected code:3 state:connected ip:192.168.1.50 channel:6 rssi:-61 quality:78% signal:good gw:ok wd:0
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>&gt; get bridge.channel
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>&gt; 1
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>&gt; set bridge.channel 6
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>OK
-</span></code></pre></div>
+<pre><code class="language-text">&gt; get wifi.status
+&gt; ssid:EastMesh-IoT status:connected code:3 state:connected ip:192.168.1.50 channel:6 rssi:-61 quality:78% signal:good gw:ok wd:0
+&gt; get bridge.channel
+&gt; 1
+&gt; set bridge.channel 6
+OK
+</code></pre>
 <p>After <code>set bridge.channel</code>, the bridge and web panel drop briefly while the radio restarts. It can look like a reboot.</p>
-<h2 id="tuning">Tuning<a class="headerlink" href="#tuning" title="Permanent link">&para;</a></h2>
+<h2 id="tuning">Tuning</h2>
 <ul>
 <li><strong>Flood hop limit:</strong> observer builds default <code>flood.max.unscoped</code> to <code>64</code>. Lower it to limit how far unscoped flood traffic is repeated. Scoped (region) floods still follow <code>flood.max</code>.</li>
 <li><strong>Battery sampling:</strong> background battery readings for MQTT and stats history are taken about once a minute. Status and telemetry requests still read it immediately.</li>
 </ul>
-<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
 <li><strong>No broker connects:</strong> check <code>get mqtt.iata</code> isn't <code>UNSET</code>, then <code>get wifi.status</code> and the NTP part of <code>get mqtt.status</code>.</li>
 <li><strong>Connected to Wi-Fi but unreachable:</strong> check <code>gw:</code> in <code>get wifi.status</code>, or run <code>wifi reconnect</code>.</li>
@@ -1145,16 +1156,14 @@
 <li><strong><code>noise_floor</code> reports <code>0</code>:</strong> check <code>get agc.reset.interval</code>. If it isn't <code>0</code>, try <code>set agc.reset.interval 0</code>.</li>
 <li><strong>Memory questions:</strong> <code>memory</code> shows heap and PSRAM use. <code>stats-core</code>, <code>stats-radio</code> and <code>stats-packets</code> show runtime counters.</li>
 </ul>
-<h2 id="related-docs">Related Docs<a class="headerlink" href="#related-docs" title="Permanent link">&para;</a></h2>
+<h2 id="related-docs">Related Docs</h2>
 <ul>
-<li><a href=".././observer-mqtt-bridge/">Observer MQTT Bridge</a></li>
-<li><a href=".././web-panel/">Repeater Web Panel</a></li>
-<li><a href=".././api/">Repeater Web API</a></li>
-<li><a href=".././migration/">Migration From xJARiD/MeshCore</a></li>
-<li><a href=".././custom-cli/#observer-commands">CLI Reference</a></li>
+<li><a href="../observer-mqtt-bridge/">Observer MQTT Bridge</a></li>
+<li><a href="../web-panel/">Repeater Web Panel</a></li>
+<li><a href="../api/">Repeater Web API</a></li>
+<li><a href="../migration/">Migration From xJARiD/MeshCore</a></li>
+<li><a href="../custom-cli/#observer-commands">CLI Reference</a></li>
 </ul>
-
-
 
 
 
@@ -1185,8 +1194,8 @@
   
   
     Made with
-    <a href="https://zensical.org/" target="_blank" rel="noopener">
-      Zensical
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
     </a>
   
 </div>
@@ -1204,10 +1213,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["content.action.edit","content.code.copy","search.highlight","search.suggest"],"search":"../assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.action.edit", "content.code.copy", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.91a19a9e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
